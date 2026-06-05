@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">SukatMoto</string>
+    <string name="app_subtitle">PRECISION ENGINE TUNING</string>
+    <string name="system_operational">SYSTEM OPERATIONAL</string>
+    <string name="active_builds">ACTIVE BUILDS</string>
+    <string name="saved_configurations">Saved Configurations</string>
+    <string name="calculators">CALCULATORS</string>
+    <string name="displacement">Displacement</string>
+    <string name="displacement_desc">Bore &amp; Stroke CC</string>
+    <string name="compression">Compression</string>
+    <string name="compression_desc">Static &amp; Dynamic</string>
+    <string name="camshaft">Camshaft</string>
+    <string name="camshaft_desc">LSA &amp; Duration</string>
+    <string name="porting">Porting</string>
+    <string name="porting_desc">Flow velocity</string>
+    <string name="recent_builds">RECENT BUILDS</string>
+    <string name="view_all">VIEW ALL</string>
+    <string name="new_build">NEW BUILD</string>
+    <string name="build_name_sample">Sniper 155 Race Build</string>
+    <string name="build_specs_sample">62.0 mm x 58.7 mm | 177.2 CC</string>
+    <string name="build_ratio_sample">12.5:1</string>
+    <string name="ratio_label">Ratio</string>
+</resources>
